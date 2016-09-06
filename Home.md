@@ -8,6 +8,9 @@ Here are some source files that describe how to use the IHttps interface (IPlayF
 * https://github.com/PlayFab/LuaSdk/blob/master/PlayFabClientSDK/PlayFab/IPlayFabHttps.lua
 * https://github.com/PlayFab/LuaSdk/blob/master/PlayFabClientSDK/PlayFab/PlayFabHttps_Defold.lua
 
+Here is a source file for initializing a custom IHttps wrapper:
+* https://github.com/PlayFab/LuaSdk/blob/master/PlayFabClientSDK/PlayFabTesting/TestPlayFabDefold.gui_script#L12
+
 Please note some additional guidelines for submitting IHttps wrappers for other engines:
 * Be sure to include a comment at the top of the file with your safe-for-work name, company name, and/or gamer-tag
 * HTTPS interface Submissions must be a single lua script file, open source, and not copyrighted
